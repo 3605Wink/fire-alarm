@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@plugin "@iconify/tailwind4" { 
+ prefix: "icon";
+ scale: 1.2;
+};
+
+@plugin "daisyui" {
+       themes: bumblebee --default, dark --prefersdark;
+}
+
+@custom-variant theme-business (selector: [data-theme="business"]);
+@custom-variant theme-dark (selector: [data-theme="dark"]);
+
+
+@plugin "daisyui/theme" {
+  name: "bumblebee";
+  default: false;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: oklch(100% 0 0);
+  --color-base-200: #ebebed;
+  --color-base-300: #eef0f2;
+  --color-base-content: oklch(20% 0 0);
+  --color-primary: oklch(85% 0.199 91.936);
+  --color-primary-content: oklch(42% 0.095 57.708);
+  --color-secondary: oklch(75% 0.183 55.934);
+  --color-secondary-content: oklch(100% 0 0);
+  --color-accent: #010101;
+  --color-accent-content: oklch(100% 0 0);
+  --color-neutral: #010101;
+  --color-neutral-content: oklch(92% 0.003 48.717);
+  --color-info: oklch(74% 0.16 232.661);
+  --color-info-content: oklch(100% 0 0);
+  --color-success: oklch(76% 0.177 163.223);
+  --color-success-content: oklch(100% 0 0);
+  --color-warning: oklch(82% 0.189 84.429);
+  --color-warning-content: oklch(100% 0 0);
+  --color-error: oklch(70% 0.191 22.216);
+  --color-error-content: oklch(100% 0 0);
+  --radius-selector: 2rem;
+  --radius-field: 2rem;
+  --radius-box: 2rem;
+  --size-selector: 0.28125rem;
+  --size-field: 0.25rem;
+  --border: 2px;
+  --depth: 0;
+  --noise: 0;
+}
+
+
+@layer base {
+  /* 针对 Firefox、IE/Edge 覆盖所有元素 */
+  *, *::before, *::after {
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+  }
+
+  /* 针对 Chrome、Safari、新版 Edge 覆盖所有元素 */
+  *::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    background: transparent !important;
+  }
+}
+
+@font-face {
+  font-family: "MiSansVF";
+  src: url("../static/MiSansVF.ttf") format("truetype");
+}
+
+:root {
+  --font-sans: "MiSansVF", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}

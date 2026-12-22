@@ -1,0 +1,26 @@
+{
+    "ALARM_FLAG": [
+        "fire",
+        "smoke",
+        "other "
+    ],
+    "EXCLUDE_ALARM_FLAG": [
+        "other"
+    ],
+    "RECORDING_VIDEO_TIME": [
+        3,
+        7
+    ],
+    "ALARM_THROTTLING_TIME": 30,
+    "RECONNECT_TIME": 10,
+    "YOLO_MODEL_PATH": "models/best.pt",
+    "ALARM_VIDEO_PATH": "alarm_videos/${id}",
+    "ALARM_VIDEO_MAX_SIZE": 50,
+    "ALARM_IMAGE_PATH": "alarm_images/${id}",
+    "ALARM_IMAGE_MAX_SIZE": 100,
+    "ALARM_LOG_PATH": "alarm_logs/${id}",
+    "ALARM_LOG_MAX_SIZE": 1000,
+    "ALARM_LOG_FILE": "alarm_log.json",
+    "ENABLE_AI_VALIDATION": true,
+    "AI_VALIDATION_TIMEOUT": 15
+}

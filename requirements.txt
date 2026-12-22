@@ -1,0 +1,18 @@
+# Flask Web 框架
+Flask>=2.0.0
+flask-sock == 0.5.0
+# OpenCV 视频处理
+opencv-python>=4.8.0
+
+# Ultralytics YOLO 目标检测
+ultralytics>=8.0.0
+
+# WebRTC (aiortc 库)
+aiortc>=1.4.0
+
+# asyncio 相关依赖（Python 3.7+ 已内置，无需额外安装）
+# aiohttp 用于 WebRTC 信令通信（可选）
+aiohttp>=3.9.0
+
+
+openai == 2.53.0

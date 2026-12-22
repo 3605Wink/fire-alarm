@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cam_001",
+    "name": "示例摄像头 A（通道）",
+    "brand": "大华",
+    "ip": "192.168.1.64",
+    "port": 554,
+    "rtsp_url": "rtsp://admin:YOUR_PASSWORD@192.168.1.64:554/cam/realmonitor?channel=1&subtype=0",
+    "username": "admin",
+    "password": "YOUR_PASSWORD",
+    "status": "offline",
+    "detectionState": "0"
+  },
+  {
+    "id": "cam_002",
+    "name": "示例摄像头 B（车道）",
+    "brand": "臻识",
+    "ip": "192.168.1.65",
+    "port": 8557,
+    "rtsp_url": "rtsp://admin:YOUR_PASSWORD@192.168.1.65:8557/h264",
+    "username": "admin",
+    "password": "YOUR_PASSWORD",
+    "status": "offline",
+    "detectionState": "0"
+  }
+]
