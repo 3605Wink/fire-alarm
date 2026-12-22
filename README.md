@@ -33,10 +33,6 @@
 
 ![检测框示例](docs/showcase/alarm-phone-fire-1.jpg)
 
-车道相机报警示例：
-
-![车道相机](docs/showcase/alarm-lane-camera.jpg)
-
 演示视频：[docs/showcase/alarm-demo.mp4](docs/showcase/alarm-demo.mp4)
 
 > 以上素材来自测试环境，仅用于演示系统效果，已隐去摄像头地址与账号信息。
